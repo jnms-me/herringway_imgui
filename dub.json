@@ -51,7 +51,7 @@
 			"dependencies"	: {
 				"d_snprintf"	: "~>1.2.1",
 				"bindbc-glfw"	: "~>1.1.0",
-		        "bindbc-opengl"	: "~>1.1.0",
+				"bindbc-opengl"	: "~>1.1.0",
 			},
 			"subConfigurations"	: {
 				"bindbc-glfw"	: "dynamicBC",
@@ -73,7 +73,7 @@
 			"sourceFiles"	: ["backends_d/imgui_impl_win32.d", "backends_d/imgui_impl_dx11.d", "backends_d/imgui_windows.d"],
 			"dependencies"	: {
 				"d_snprintf"	: "~>1.2.1",
-                "directx-d"     : "~>0.14.1",
+				"directx-d"		: "~>0.14.1",
 			},
 			"versions": [
 				"IMGUI_WIN32",
