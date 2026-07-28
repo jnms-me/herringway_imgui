@@ -66,6 +66,28 @@
 			"libs-windows"	: ["Imm32", "User32"],
 		},
 		{
+			"name"			: "sdl3_opengl3",
+			"description"	: "Example SDL 3 OpenGl 3",
+			"targetType"	: "executable",
+			"sourcePaths"	: ["source", "examples_d/common", "examples_d/example_sdl3_opengl3"],
+			"sourceFiles"	: ["backends_d/imgui_impl_sdl3.d", "backends_d/imgui_impl_opengl3.d", "backends_d/imgui_impl_opengl3_loader.d"],
+			"dependencies"	: {
+				"d_snprintf"	: "~>1.2.1",
+				"bindbc-sdl"	: "~>2.4.2",
+				"bindbc-opengl"	: "~>1.1.0",
+			},
+			"subConfigurations"	: {
+				"bindbc-sdl"	: "dynamic",
+			},
+			"versions": [
+				"SDL_3_4",
+				"GL_33",
+				"IMGUI_SDL3",
+				"IMGUI_OPENGL3",
+			],
+			"libs-windows"	: ["Imm32", "User32"],
+		},
+		{
 			"name"			: "win32_directx11",
 			"description"	: "Example Win32 DirectX 11",
 			"targetType"	: "executable",
