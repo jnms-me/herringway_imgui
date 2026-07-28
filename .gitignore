@@ -64,6 +64,9 @@ examples/example_sdl2_sdlrenderer/example_sdl2_sdlrenderer
 /.dub
 dub.selections.json
 
+# Examples executables
+/herringway_dimgui_*
+
 ## VS Code settings
 /.vscode
 
